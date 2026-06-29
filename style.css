@@ -1,3 +1,22 @@
+/* VARIAVEIS */
+
+:root{
+    /* Cores */
+    --primary: #050505;
+    --secondary: #00b894;
+    --secondary-rgb: 0, 184, 148;
+
+    --text-primary: #fff;
+    --text-secondary: rgba(255,255,255,.75);
+
+    --surface: #111;
+
+     /* Layout */
+    --container: 1400px;
+
+    --header-h: 100px;
+}
+
 /* RESET */
 
 *{
