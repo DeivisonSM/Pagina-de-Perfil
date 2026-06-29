@@ -365,3 +365,52 @@ header nav a:hover::after{
     background-color: var(--secondary);
     color:var(--text-secondary);
 }
+
+/* CONTATO */
+
+.contato .interface{
+    margin-top: -100px; /*********/
+    text-align: center;
+}
+
+.redes-sociais{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.social-card{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 25px;
+    text-decoration: none;
+    background: var(--surface);
+    border: 1px solid #222;
+    border-radius: 18px;
+    transition: .3s;
+}
+
+.social-card:hover{
+    transform: translateY(-8px);
+    border-color: var(--secondary);
+    box-shadow: 0 10px 30px rgba(22,160,133,.25);
+}
+
+.social-card i{
+    font-size: 36px;
+    color: var(--secondary);
+    width: 45px;
+    text-align: center;
+}
+
+.social-card h3{
+    font-weight: 800;
+    color: var(--text-primary);
+    margin-bottom: 5px;
+}
+
+.social-card span{
+    color: var(--text-secondary);
+    font-size: 15px;
+}
