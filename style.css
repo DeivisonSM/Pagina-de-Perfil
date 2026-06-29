@@ -414,3 +414,19 @@ header nav a:hover::after{
     color: var(--text-secondary);
     font-size: 15px;
 }
+
+/* ANIMACOES */
+
+@keyframes seta{
+    0%{
+        transform: translate(-50%,0);
+    }
+
+    50%{
+        transform: translate(-50%,10px);
+    }
+
+    100%{
+        transform: translate(-50%,0);
+    }
+}
